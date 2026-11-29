@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:00:33Z",
+  "updated_at": "2026-11-29T05:00:38Z",
   "assets": [
     {
       "name": "VOO",
@@ -65,7 +65,7 @@
       "name": "BTC-USD",
       "display_name": "BTCUSD",
       "currency": "USD",
-      "current": 59193.85,
+      "current": 59257.74,
       "prev": 59866.37,
       "prev2": 60494.71,
       "prev3": 60378.2,
@@ -75,7 +75,7 @@
       "name": "GC=F",
       "display_name": "Gold(CFD)",
       "currency": "USD",
-      "current": 3639.6,
+      "current": 3668.5,
       "prev": 3535.8,
       "prev2": 3561.9,
       "prev3": 3651.4,
