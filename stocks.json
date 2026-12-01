@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:00:35Z",
+  "updated_at": "2026-12-01T05:00:33Z",
   "assets": [
     {
       "name": "VOO",
@@ -35,10 +35,10 @@
       "name": "GOOG",
       "display_name": "GOOG",
       "currency": "USD",
-      "current": 272.44,
-      "prev": 270.98,
-      "prev2": 276.58,
-      "prev3": 279.53,
+      "current": 291.78,
+      "prev": 272.44,
+      "prev2": 270.98,
+      "prev3": 276.58,
       "stale": false
     },
     {
@@ -65,7 +65,7 @@
       "name": "BTC-USD",
       "display_name": "BTCUSD",
       "currency": "USD",
-      "current": 59345.78,
+      "current": 60432.05,
       "prev": 59959.48,
       "prev2": 59321.42,
       "prev3": 59866.37,
@@ -75,7 +75,7 @@
       "name": "GC=F",
       "display_name": "Gold(CFD)",
       "currency": "USD",
-      "current": 3623.6,
+      "current": 3665.8,
       "prev": 3639.6,
       "prev2": 3535.8,
       "prev3": 3561.9,
