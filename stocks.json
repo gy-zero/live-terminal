@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:00:30Z",
+  "updated_at": "2026-12-05T23:00:32Z",
   "assets": [
     {
       "name": "VOO",
@@ -65,7 +65,7 @@
       "name": "BTC-USD",
       "display_name": "BTCUSD",
       "currency": "USD",
-      "current": 43172.44,
+      "current": 42736.28,
       "prev": 45358.29,
       "prev2": 52760.89,
       "prev3": 58867.99,
