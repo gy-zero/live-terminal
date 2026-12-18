@@ -1,41 +1,11 @@
 {
-  "updated_at": "2026-12-18T14:05:34Z",
+  "updated_at": "2026-12-18T20:05:31Z",
   "international": [
     {
-      "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rQ2ZqRWc0UExnU3JxZWFpOVYwQnN6dVlKd0FtVzYwdHNQZlBveVNTUU9jNTdBcnRRMEVRYU1WbnlzbDVNZENWN0tzQno2TjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZ3ZEN0VUWjJTQ21kUjI5MTdkRXM5NU9pLTcyZVRvc2V2MG94QUdnMWc1cnlxUVc1Q3VybDlCZmFqUXdyc09KSm5YQ1FzVTVNN0d5MV9Bb3FUWlp1U2FxNWJPRzhpTGPSAWxBVV95cUxOWXpIOV9YOEVaZGV1MEhXVllkLTRwTWRoS3lYb0w0NURMa3V2RkktR3ZnSk5DZWtIbkRYZWQzaUFsTXNXN0FCNWY2blMxWXYwMnNMLUtrb1dpT2YzMlN3YnV0UWZJMWNyQUg2dV8?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
-      "published_at": "2026-12-17T21:21:44Z"
-    },
-    {
-      "title": "日本北海道外海規模7.2地震 台灣氣象署發布海嘯消息",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNV0NPMGVVR2t3dm1IcWxPSFg4WElta3ZYTFZjbXlCVnRBOGNFOEFXRk1CaHh3NTFrdUZNdllwLVhvNzNPV2RhU2R5dllEUnJrTmRCeWJCLTR5cWhRZzFGUEVFems5UmtxVEZVcHN6ZEFOMXl1N2FBbG0yckNIWDJyRzY5YV9JNGlSc29aeGoxZDBpX0s1MGxNN3plY2I0cVdnaUkwNWpLQTg3N05GX1ktWDBXMHNTQ0g4aWpWRTJoQ1h2M25neWpydWUxcnpNRzAtN3hyODNGYjNHVnpKVTJKSkl0VHdOZFdLczg0NFltTFRsNmtFbmZQdmQ0Tm1EMjFLZnpnRUdsRkh5QUtyWDlwaW1nU2ZJYW9KTDdKRDlOS1JpVmpCUW03NGR5RC1mdnUtaWR3M1c2MXdmYzFlY2djY2pGTXRIR1pWUkNkM1ZwZWFmVFh1QURzWVpNMlNoaVU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T13:32:44Z"
-    },
-    {
-      "title": "以色列間諜美人計？白宮幕僚遭色誘淪笑柄 同僚吐槽：這種美女他根本追不到",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aSjVVd2hpV2JiUVhHaVhlRC1La0tNd0xTajJZTUtwOUtnMW91N05lbEwzdXZaRE5ZRGNXX016MldWT1F0NkFmX2tNX3pIbFUx0gFWQVVfeXFMTkxuc1M5ekV0Vi1DanJGNmJvYUFEbGxUTVNrajUtVGFWMWlXVGxaYzZJbmdIaXpLOEg3UHcwbEFxcE5aMDU4WDJRVzFrNm9KdVJIZDBBdmc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T06:24:05Z"
-    },
-    {
-      "title": "中國甘肅5.8地震釀62死、損6千房屋 分析：已「脫貧」仍有大片土坯房、經濟發展落後 | 太報",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZXpQNzZ5TmhfaWVpOE1DZlB2LU9pS2FNSEYxRXNiZm9CZWRqRTBURTM0MVZteEtjRk9OaWJNOUp2NzdlLW9rTFpZRWxaUk1Kd0Z3UkVn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-17T03:05:09Z"
-    },
-    {
-      "title": "徒手爬火山口 21歲攀岩家抓不住「墜硫磺水池」慘死",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOZU9iZGQ1Zk1yajNfQWZOLTVSOV9nR2xlamxWdkxOaHpDSFNuOFk0b2ZZY0RMcVk4R0wtZDQtQVBhTndqX3lGdEVHcHhzTzBpZm1UeGZpeWltVEtPT0VSdGNKT3FQWW5pUWNMOXZzREJ3eTEtbTlUWDdhQ0hyNUltNVB2NTByeWlrdDZvN3k0ZXo5TW1COThsWmJBTmUwdVdWLUVMeGZOTU5YNTFUYUxXRVFFRnp5QXZSQkRZaVZlM3lOUGFNcnliNE1YZXBndXdkUG1CaEFOc09ZLWxpRUlLeWlJM0RnUVZjTDlpOFZtbHBQcGtrSDBtbkt1ajRqWERTenRwYmthM2dDc3NFa3o1U1JIaGl4RDJudWl6Umwtd0gtTjJZX1FOV1lPS2lwN3RhTGhJYVVwTUEyTThBVlJ4Y2JsWDlhOFJmM2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T09:57:00Z"
-    },
-    {
-      "title": "菲律賓副總統 被彈劾解職",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JZnFSV3pxZ1A0ZWQ0QnEtOF9fbDM0VC1HZWozbTJmNE9DM09UUUNJT1p1MHVrOXVGSTJCUF90MXNNdEROX1E2ZUpGdnpLZ2tFSnViWDBXMWxWeGN30gFiQVVfeXFMTWhOc0hvMGhleENOMGJOdjZ0XzZhQmlIeU8xdmNiMHgtYlhzWEduVm82YTczUC1ZT0gtbzJDU1dDVWR1ckpzc1JtVFdhdVd2Y1l3OTN2QjdCMzRLRWwwWEY0Nnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-17T21:30:00Z"
+      "published_at": "2026-12-18T10:11:45Z"
     },
     {
       "title": "日本4艘金剛級神盾艦延後除役 台灣重啟6千噸神盾艦計畫加速追趕",
@@ -44,22 +14,16 @@
       "published_at": "2026-12-16T01:00:00Z"
     },
     {
-      "title": "共和黨集體倒戈 POLITICO：川普已失去國會掌控 議員直言厭倦護航",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JbUdFbHMtdXRJcThYQWNlNlJQXzRDczNFZTJMTk1VaGJGeC14V0JOZ2NIeEZ0QXZLekphZ1VWQi1BdHdHWjBfeGJNNFUxbDFzUEJFSDR6cVEtRE0xYnNoU3h30gFnQVVfeXFMUFQ2bUVlV01xNlJGc3VLdnJVZnh1T0l5aHNYelBiUTFMNFFPZVpmWDJwclQxaG5FcXNEN2JTNGwtZTF1a1JiOFJaSkktOXk4SzdmTEtDRklCaDd3SnI5dnBlZ3pTT2kzdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "北海道外海規模7.2地震最大震度5強沒停電也無需擔心海嘯| 世界萬象| 全球",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54Yy0yeXJ4MGZOM2JrSHRXRWtOWTdzMGgzTXoxWThGclEtSzBRTXNEWjJlazdiT2NxRUlTaXpEakdSbzZ3MGpwejdDcUpmWTFo?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
-      "published_at": "2026-12-18T01:20:48Z"
+      "published_at": "2026-12-18T15:13:06Z"
     },
     {
-      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZ3ZEN0VUWjJTQ21kUjI5MTdkRXM5NU9pLTcyZVRvc2V2MG94QUdnMWc1cnlxUVc1Q3VybDlCZmFqUXdyc09KSm5YQ1FzVTVNN0d5MV9Bb3FUWlp1U2FxNWJPRzhpTGPSAWxBVV95cUxOWXpIOV9YOEVaZGV1MEhXVllkLTRwTWRoS3lYb0w0NURMa3V2RkktR3ZnSk5DZWtIbkRYZWQzaUFsTXNXN0FCNWY2blMxWXYwMnNMLUtrb1dpT2YzMlN3YnV0UWZJMWNyQUg2dV8?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "徒手爬火山口 21歲攀岩家抓不住「墜硫磺水池」慘死",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOZU9iZGQ1Zk1yajNfQWZOLTVSOV9nR2xlamxWdkxOaHpDSFNuOFk0b2ZZY0RMcVk4R0wtZDQtQVBhTndqX3lGdEVHcHhzTzBpZm1UeGZpeWltVEtPT0VSdGNKT3FQWW5pUWNMOXZzREJ3eTEtbTlUWDdhQ0hyNUltNVB2NTByeWlrdDZvN3k0ZXo5TW1COThsWmJBTmUwdVdWLUVMeGZOTU5YNTFUYUxXRVFFRnp5QXZSQkRZaVZlM3lOUGFNcnliNE1YZXBndXdkUG1CaEFOc09ZLWxpRUlLeWlJM0RnUVZjTDlpOFZtbHBQcGtrSDBtbkt1ajRqWERTenRwYmthM2dDc3NFa3o1U1JIaGl4RDJudWl6Umwtd0gtTjJZX1FOV1lPS2lwN3RhTGhJYVVwTUEyTThBVlJ4Y2JsWDlhOFJmM2c?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
-      "published_at": "2026-12-18T02:37:22Z"
-    },
-    {
-      "title": "北京對「習川會」高度評價，但現實情況更為複雜- 紐約時報中文網",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ySm1jRGlIcjJPNk1UczlQVkZlVTVMTlRDQnRuUHc3ZElOMzl5OFU1S3dSelZMb21nRVJxSThsZlo1UzZLQXlnSnBRQ2NpMU5BMGFPcmlUNVNSQkV0Z2VqUnlPVlFKRHRTdGM1UW5ZY3JIbTdweTFOU09xVXE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-17T02:02:39Z"
+      "published_at": "2026-12-18T09:57:00Z"
     },
     {
       "title": "陸提二戰抗日遭美要求寫「中華民國」 傳美中俄峰會明年再現",
@@ -68,28 +32,46 @@
       "published_at": "2026-12-18T06:34:23Z"
     },
     {
+      "title": "北京對「習川會」高度評價，但現實情況更為複雜- 紐約時報中文網",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ySm1jRGlIcjJPNk1UczlQVkZlVTVMTlRDQnRuUHc3ZElOMzl5OFU1S3dSelZMb21nRVJxSThsZlo1UzZLQXlnSnBRQ2NpMU5BMGFPcmlUNVNSQkV0Z2VqUnlPVlFKRHRTdGM1UW5ZY3JIbTdweTFOU09xVXE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-17T02:02:39Z"
+    },
+    {
+      "title": "共和黨集體倒戈 POLITICO：川普已失去國會掌控 議員直言厭倦護航",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JbUdFbHMtdXRJcThYQWNlNlJQXzRDczNFZTJMTk1VaGJGeC14V0JOZ2NIeEZ0QXZLekphZ1VWQi1BdHdHWjBfeGJNNFUxbDFzUEJFSDR6cVEtRE0xYnNoU3h30gFnQVVfeXFMUFQ2bUVlV01xNlJGc3VLdnJVZnh1T0l5aHNYelBiUTFMNFFPZVpmWDJwclQxaG5FcXNEN2JTNGwtZTF1a1JiOFJaSkktOXk4SzdmTEtDRklCaDd3SnI5dnBlZ3pTT2kzdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-18T01:20:48Z"
+    },
+    {
+      "title": "以色列美女疑鎖定川普年輕幕僚！喝酒聊天遭美方盯上 FBI急向白宮示警",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOT0I5Z0JjdXJWVzNZeG4tTHBOaVoxNFNkMmpYQjZ3QU9rZUR3NjVjbzhDWmZpcGNOYWozUDY1RzA0MGVzMFBiQXpvZjI4TU8zZEFLOHgxVU9IbktJdWU3YTJuY2RrelpKZTNCZEJfMjViQ292OGkzNHJ2RHBOVGx0VVBmR3pYdkZBeWh2encxMUp2MTk1NW5xSlVKbVNvUUNhQ0ViNUFIQWVEOWNmTldES2tyTmFPajNYYzJPQXhxeUJzYjNVdzdsbmR1anVZMjNiS3owcUNxd3VzQjZuS2ttcHVHdWwxQ3B0T2w3bW5xWHcyQ0FRVVZNYVhEcmlwUWJzQk5CckFQUm5YR3ZVQWdwYU02bjFRNnVCaS0zeUsyNFkzT1pCemxzb0xOdTdxTEQyOExDSEpYZ2pjRThrMnRPV3lmNWpyUDM2ZzRUemM0MzNBVDBSX3gxVXE4YWhhS3BHNGJ2Z3dxVHRUbmtodVFyWXlYN1ZoZjdTNkhmMWRfWHhxd3R5bVNkdW9LQjg1cGxVQ0JFMWRTUWt3bnNISWV6d3dHSGs0U29MRmc4SXowczU0OFdnNnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-18T11:56:00Z"
+    },
+    {
+      "title": "女歌手辱罵梁傑財…約30官員要求取消演出 她嗆「中國心理戰」",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03TTBvUFE0c2pFNFZNNl9oUVpVTkZUNU5XcUMwLUZUTWV2dldyMmlERVJIakoxSGlLTWd6U3VxSU1vN2VnUDhJZ1ZQMFJRVnIt?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-12T16:40:16Z"
+    },
+    {
+      "title": "菲律賓副總統 被彈劾解職",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JZnFSV3pxZ1A0ZWQ0QnEtOF9fbDM0VC1HZWozbTJmNE9DM09UUUNJT1p1MHVrOXVGSTJCUF90MXNNdEROX1E2ZUpGdnpLZ2tFSnViWDBXMWxWeGN30gFiQVVfeXFMTWhOc0hvMGhleENOMGJOdjZ0XzZhQmlIeU8xdmNiMHgtYlhzWEduVm82YTczUC1ZT0gtbzJDU1dDVWR1ckpzc1JtVFdhdVd2Y1l3OTN2QjdCMzRLRWwwWEY0Nnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-17T21:30:00Z"
+    },
+    {
       "title": "告別單邊制裁 陸反制3階段拆解",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FamdBN3E3TkUySmhmM3NDMXc3VHU5SG04YnQwNDdqWE5KTDgzLTZFU2JCOW9na2ZDWTNFSXMwbE5oX3dGeHdUdXlwOEVVM0E5UktkTVJDZ1pfajFQQlRqSVlXNUIyMlZBOXhz?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
       "published_at": "2026-12-14T20:10:00Z"
     },
     {
-      "title": "日熊本餐廳禁止台灣人入店 原因曝光牙線棒、熱水成導火線",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VbmZOdXk3c3k0M3M3SHloRmg5THVaQllQNEJpSHZJN2t4TFd2emhobmQwOEN3RHllOFd4dVFuWnlhdHlIUWhYUVFUNmlRVTQ4dm8w?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "中國甘肅5.8地震釀62死、損6千房屋 分析：已「脫貧」仍有大片土坯房、經濟發展落後 | 太報",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZXpQNzZ5TmhfaWVpOE1DZlB2LU9pS2FNSEYxRXNiZm9CZWRqRTBURTM0MVZteEtjRk9OaWJNOUp2NzdlLW9rTFpZRWxaUk1Kd0Z3UkVn?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
-      "published_at": "2026-12-18T01:27:33Z"
-    },
-    {
-      "title": "美眾院報告挺台軍購 籲售6架E-2D並合造現代化巡防艦艇",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RTEtVeENlaTU5VlZPN2UtUG1oTTF3MHRZcTktd0NGMHNLbkZLWkw5Z20tQlFuT3hRVm5fQU1fOVpJVERSWURMWURmZDZ1NGpralBPQjdhSmdRak9Mc3BnbNIBZkFVX3lxTE9ZZjJjRVg5a2V3VVVSZjQxU243MWFNdEV1TG5Bakp6Yjd0cFJ1ejFUNUwyUE5GMHNoSTNOYmx1V1Nkc3M5TGJob29jeG1lZlpXZ0Z4WkRiMTlCODc3eEJfR0tETFF6QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T02:32:00Z"
-    },
-    {
-      "title": "700年上議院走入歷史？英相拋民選取代 白金漢宮罕見發聲",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMVA3ZnViREhPWGdSVlFJNFBBVXRId2NmUkNHRjYyajdkWWdLVkxxaFg4eHVyNC1fRFdaM0J3UlhrOVF6ZnlhZDBxQ1RleUlvMll3SnVwWXBaeVRKdjFzU3NpNk9sZ9IBa0FVX3lxTFBGc2ZLUW5KVUNzX2t2UHVETXNYaDZUTlFSdWo0MXduVE5idDNsM2dReU9aajlNcDJrR3NxSjdZMFlaeWFCeVFJOHN2bHZtTWhrbGViQkhMM1V5amdwTUoxeXlMVnVPZi0zblJv?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T01:34:32Z"
+      "published_at": "2026-12-17T03:05:09Z"
     },
     {
       "title": "聯合報社論／雖是G20高峰會，卻由美中G2主導",
@@ -98,28 +80,46 @@
       "published_at": "2026-12-17T17:00:11Z"
     },
     {
-      "title": "遲未聲援華人廚師命案引抵制聲浪！谷愛凌捐款350萬仍難平眾怒 代言品牌波司登突撤廣告急切割",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jNHZHVXhUamhVcVpDOVItbm5lNzJZMWN2MEw3VWxSdDBpZzZfdW5wcnJpU0R4ZkZ1b0Fqd0FZcjhsM1ZEWlJWQ0lJbDVKdC1Sd1V2LUdkcWZSVlU4eXAwbnZiMklEbkdWam15QXB3VlNGazVQS0FPNVdSNHRWcmvSAV9BVV95cUxPbUdyVmNtTXVfeDdUREtZLWoxZWxfdnA0RzYyOW5jTHFvd1dleVptd0NhbE1lVlVYVmREMGlhbzhfMEpQOFlQNW5jZFo4Z1I5Wk9WaDZlY1VLV1hIQjIyMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "700年上議院走入歷史？英相拋民選取代 白金漢宮罕見發聲",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMVA3ZnViREhPWGdSVlFJNFBBVXRId2NmUkNHRjYyajdkWWdLVkxxaFg4eHVyNC1fRFdaM0J3UlhrOVF6ZnlhZDBxQ1RleUlvMll3SnVwWXBaeVRKdjFzU3NpNk9sZ9IBa0FVX3lxTFBGc2ZLUW5KVUNzX2t2UHVETXNYaDZUTlFSdWo0MXduVE5idDNsM2dReU9aajlNcDJrR3NxSjdZMFlaeWFCeVFJOHN2bHZtTWhrbGViQkhMM1V5amdwTUoxeXlMVnVPZi0zblJv?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
-      "published_at": "2026-12-12T04:56:34Z"
-    },
-    {
-      "title": "紅衣長髮「女鬼」 現身深山！警方怒喊「蹲下」 抓到了",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44UUhYaXc0UFoxTUhfM3RLNkwwZHVxUmhGX2ZpOWFxLS1fNU1UQ0tPVC0wUDNacFMwcUpsdm5rYWNFYjEyaWw0SDYzRGZaa2d0QTBF?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T03:18:00Z"
-    },
-    {
-      "title": "神仙老闆竟成噩夢！月薪近5萬「包吃包住」進口水果隨便吃 保母做半年倒貼40萬...驚人套路曝",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQVk5RRmZxb0RISjVEcGtnMkJpNlBSX0NtdXF1NkJmX256Sk1wNW1SR2FjV2JmZzFzUG1mVzZSek1HTmJKczB4UV95ZGpTeVN0R2JHZkphLUNXWms0S0xGME9zXzVabWxtWHNueTBoaGlUWi1XUFJTS1dwX2F3aVhHalBtZlh4OFo1ajh4d1IxSENRT2xWSVlhSXB4el9xazJhRUlQTnFOYlhXSHV6bFI5RV9BaXZGU1ZMeDVNY3ZlbHdIRThCR2tZbXBJeUVhUFhOZHlaY1pPZlg5cTVwdXgzVkVjZlBJM3hJR2U2b0NFUk40LVVnTFA0Z3NaZjhIVm1tQVNFV1ZSU3dGM3l5N19SNHZCTzZKTlFOdUJ4R2NPOG03TGZ6SVVIRk5VTDB1MmpfcEFvWUZ2MjlZTUVwQlFMRDRVaFZnMGJiLUpWY1dmM3ptcm4wb2NvTmhFdEg4MThBWENQX29McWpwZFRlVlFQb0JLajFfQ0VpODJFYldtdHpCUXp3SUdGLU5lMmYtbW5nWWhua3FiaHVEQXIxb3FqTG9rb2xSRDM2ak9PdlJHZmRMTHVuYzdqejJSWTl5cmswc3lhZFM1LTdCVnNnWERGcA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News International",
-      "published_at": "2026-12-18T06:53:36Z"
+      "published_at": "2026-12-18T01:34:32Z"
     },
     {
       "title": "影／塞爾維亞軍工廠爆炸畫面曝光！釀11死1770傷 不排除遭蓄意破壞",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xN2kxOUxTZ1dsbzljcjdsemZzSF9rZ29Kek93U3NMeHZ4OWNyYktHV0VXejU5NTVvWnQzTDM1MkNzNmVvdnlEeWEtM0dXZGFm0gFWQVVfeXFMTXB2aU9VaUZhWTJDdEdoWGFNWDZ1aHBJUGdSdHlNVkJSd3VmQjNiV2NySExWNU4xUHhmN0ZHcU5PMEM0WE85RXJ0LTZ5RFdzZUpuLW4xMHc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News International",
       "published_at": "2026-12-12T23:54:57Z"
+    },
+    {
+      "title": "力挺范斯與魯比歐搭檔競選2028年總統 川普：誰能擊敗這組合？",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTWFtaDhKUDQ1czBzWWJycGJtQVdmNDlsNGVBVzczamZwa0c5MmxVeWFZSnJwLV9tSzA2TGdaZDZXMVpVNHlVVVJXSGRYY0U1Y0NaUGc2Mng5OWthUjVrb0Rpa0o1QdIBa0FVX3lxTE83ZUk1c3ZPVnpMRHBLRTIyc0JodnVaV3diT2UzX3BrcFFSRGdMaXMtNldFbFlPTUd4NmN0X3VNWFh3aVRDRkUyUER3V2NlTjdVeDVNQWQtNnhEemN5NDQ1Vnl0LU5HbWhoY3dN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-18T01:34:35Z"
+    },
+    {
+      "title": "熊本餐廳「禁台灣人」用餐，牙線、熱水成導火線！赴日「要熱水」禮儀須注意",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DWklNU0VsV204YWVTYUlVQm4zOXhIX1dIZFRHNjNVaFJvVjlNQ190M1dJY1FZQkxsR0RSM2dUejM2SzJOTWlqUzhwcUJZVTRPNVhRT01IRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-18T09:20:00Z"
+    },
+    {
+      "title": "美國眾院通過「豪豬法案」送交川普簽署，台灣獲北約+的軍售待遇有哪些影響？",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qbmdvWlNzYnZVcnRHNFNoS00zbFBFQm1ncE9KeGlxQmhJWlpqbk1xZ0pkX0pIRkdNZVRMQ0NoMG5YdUdHdTNGVUVIOHI0YXlreXBSVw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-17T09:14:00Z"
+    },
+    {
+      "title": "退役中將赴中國航展嗨喊「突飛猛進」出事了！反遭鐵拳畫面曝光 遭點名：取消退休俸",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOdVVlUy1HWnNUc3JwNXk3d3JSWEkwYmNnbF9lZm5Ic1BId1Vrdi0zNWhVZ0hPM2lKd3lmbXE3dWQyQnFHeVRHUHRVRHBxNDVSX0NiUFU5QVFTb2prclZPdDZMS0pPVFZ6MWxEY1BmWS1BQkNHSkxNZU50ZUxnQjVGSk1md0xLelhlNUItNkc1TzhnbC1ON3ZnNUREaEVmUmhXMEpOX0dLelp2bEpNYloxa0dVdGxTalBRQm13b3J6M3R4SDB6bkswajh4bkFPbVNKNXYzbWd0c21HNXVUd2RiUlRuMF8wMGNRdFNWWndHZnhmZzZCSTRaZUl6UFVSaUpHTW1pLVJ5Q3h3Y19NYUpkcFV6U2VyQnVoSTB3UjNXZkt6Tk1QVFNoWGZzWTdVc0xiUk9jZDlYdUZCMnlndHEyM0h1a3VrdnljUzhQLVFubDFiUEpQcmdUN19iekVJcFVNLVFsY2Z0SHJyZjBGckU0MXpQMjMxT2FQRnF3MlE2UWtYWTZDMTgzcWV2bU1CNmxVdVR2UUNodm1Jem41TGRnQmJ4T1hzMHJ2bVQ3RFJST2lUWERQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-18T07:21:08Z"
+    },
+    {
+      "title": "澤倫斯基願下台換俄烏和平！川普G20順勢逼宮 要他說到做到",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TMTBGYzc4MFI4RHY2c0lKdE12U2RtNndFRGo1STZ6Z0tsd3ZDM3lkVzFoTDNxa0ZILXlnUWI3VGNiVVkxcmFvOUVxXzd6VXIw0gFWQVVfeXFMTmg2VzFFamxNcURRTWQ3cHhSVU9PUWJHS0lnVm5BeS1jMi1DbkVWbU1oTVl2T3lndi1TSFY2MGoyMnRPMDJSTTFPZDBvYkJiRVlsam5Zd0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News International",
+      "published_at": "2026-12-16T00:30:01Z"
     }
   ],
   "tech_science": [
@@ -130,28 +130,52 @@
       "published_at": "2026-12-18T13:15:02Z"
     },
     {
-      "title": "《Vindictus: Defying Fate》1月公測 PS5與PC跨平台",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JNDhhVldObzE2emVDSkFpXzVyOEo0ZjJnaVd5VDd0RGlidUpSdmlBZ010XzJLRW9CT3FES2J0bkJKNzliSmJYbDdJNHowT2dtR3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "《Vindictus: Defying Fate》台灣 1 月 7 日開始公測 PS5、PC 可跨平台",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wQUY3SHNlZ3hFemx6V2h3MEtZQi15b1RZcW0yZ1VJME1sa0dGdEZjM19jdXNFby1GcEV2VHI1ZG9EdVMyTjhjTTFJTEtORkt6UWRRLWZvZko2bmZKQmc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-13T11:41:29Z"
+      "published_at": "2026-12-14T00:00:00Z"
     },
     {
-      "title": "萬代南夢宮娛樂 Steam 冬季特賣開始 《數碼寶貝物語 時空異客》標準版推出 5 折優惠",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11ZTRnZE84NmRYd3NyUkxEQVI0UUpjdVNZdGMxRU9HYjliZHV5YTh5STdvc0JReFhveTB1QVBJYVN3N1cxN04tOXlIaWs4RkRrOEZzRXFfbEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "傳奇情報員歸來！ 暢銷諜報電影改編遊戲《007 初露鋒芒》確定製作續篇作品- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sU1Vqazc1Wjc4RzIyeTdOLUF2TUM5SzRsem1qNG9QWTdpeU9fUWtHRjNTQXlkUmdHc0FERkQ4RHZOYjFhMndXUkFJVmhWWmJpLXg0ZjF5VFQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T10:40:49Z"
+      "published_at": "2026-12-18T15:27:38Z"
     },
     {
-      "title": "【電玩瘋】836 集 Nihon Falcom 宣布推出《界之軌跡II》、《空之軌跡the 3rd》完全重製等消息- 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRUpkTmpKdE9hcS1BRXdUT3hpUUxxZGpUWTAwdnFGNzBndkx5YjVFSTUzTGdrNHl6WnRoUExaWHRONDdXM3A2OUtDZ1BRYXFjU0N1Q0ViQlo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Falcom《軌跡》系列新作情報公開！《界之軌跡Ⅱ》2027年推出，《空之軌跡the 3rd》《零之軌跡》確定完全重製",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9meGtTMU5FZkdXemFrS0tpUldFSkVZaTh6enE5NUlGbTZHd3V0aU54OVRwTkR2UWp4b3Bkb0Nqb2lyYVljV2hzc1FzcHFySzUwSlRRZ1BXNWpMUXRGRE9OR1VJbWpsY29NM0dJeFlYTHhZTzA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T13:09:40Z"
+      "published_at": "2026-12-18T18:43:32Z"
     },
     {
-      "title": "《落櫻散華抄 Re：Member》Web 版公開",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GQ2NVT0NJaUN3Y3dEUmNNM1dLazUwWUtieHlzZ2RFOWpnUVhIZjZFODlTcGFFN2YwanJFR3l1a0gzQ1AwTFZSbVJCRkZjcVV3S05lRWVxd3UtTk83aWgza3ZVNA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "《仁王 3》DLC 第二彈「天草大亂」正式發布全新場景「島原」＆終局挑戰登場《Nioh 3》",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eEhfVy1ROUl3LV85ZjkzSFl3WjctS2k5QVQ5Nkhjal9nQ0U0c1UzdVMtTGoyVDdRaVdnNFBUODJPVEZCUTdLUXdmQ2R2MlJ3cUxpUlFJd0g?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T08:33:24Z"
+      "published_at": "2026-12-18T12:05:10Z"
+    },
+    {
+      "title": "進化的破壞美學！ 華麗槍戰動作遊戲《槍神G.O.R.E. 血熱》確定 2027 年 3 月登場- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HZzc0bEt4dkZqS1k5am9hem5LR1dCZk5wMDczSDlaUjc4QVNNaFhaZHVUNWJjMXM1Vm9mclJueWZ2T0JlZ1BKYllsYXlxNF83MEtYaTQ5bW4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News AI / Tech",
+      "published_at": "2026-12-18T13:34:00Z"
+    },
+    {
+      "title": "《異星遺航》搶先體驗首次大型更新上線 開放第 4 種天梭艇「偵察天梭艇」",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0lWd2oyN21IalJMTEd4OTBHUHZUTTk3ZlN0REEzVll5R3RDZFUxYVZiR3lmeWtVRjRsY1had2JSTjEzdHRFSzRJWGxvY251aTlzdkNfSG5jY2NuRUM4ZFNIOWVucVNwaURibXBHY0hPNjVoNUxVSUI5ZWIzNTR5SExwa0tsS2M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News AI / Tech",
+      "published_at": "2026-12-18T08:56:51Z"
+    },
+    {
+      "title": "卡普空敲定《Mega Man: Dual Override》發售日 2027年4月登全平台",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHJWMDdQSFBmNDdnYXZUQkY1VTFUWm4tcFZxel8wLXpXUjUyMjIwdkNZTnQtNTdXMm1BTG9nbWhEZjBRYTI5ajQ3NlIwNlNCWjMyVHN4Z1Z6empzQWRtWlVVamwxMmVybUpaZnR2SjVDcnliWUwwRlljYy1OR2FXWk96aTYxbzU1cXpCVnNfNDFkNTgtZ0RjRUxQQXF0OU5hdWRJYWZKMWx2MVRGeXJBVVR0S0F5UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News AI / Tech",
+      "published_at": "2026-12-18T07:05:08Z"
+    },
+    {
+      "title": "用三消打倒惡魔！《鏈鋸人》首款手機遊戲《鏈鋸人 惡魔粉碎》開放全球事前登錄！",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPUVprbk83cXQ4RzlQODdPRVpDLUpnN2lSWkd6azVBby1TZllOWXVBcHZEQUF4Rzl5YkJxbTI1WlJFTlo1UWNXZUtmeUtTOGtvU1BJQ2prTmZPaE03NDFrZlF4b0E1QXh6RzhpUA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News AI / Tech",
+      "published_at": "2026-12-18T14:49:00Z"
     },
     {
       "title": "《勇闖死人谷：暗黑之日》1.0 正式版發售日公布預計推出含多結局的全新逃離計畫《Into the Dead: Our Darkest Days》",
@@ -160,46 +184,28 @@
       "published_at": "2026-12-18T11:24:18Z"
     },
     {
-      "title": "《仁王 3》DLC 第二彈「天草大亂」正式發布全新場景「島原」＆終局挑戰登場- 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92QkduekhaVEE2eGprQ1ZpQmlEb3ZwNXVxSnlNU08wbEt2RDhYSldwQlVSS0lCeFhTWGdWdXkwOUxUTEN1d2hBR1NNZ0p6cF9XSC1WUEt4M28?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "《靈魂行者》新突襲副本「暗影共鳴」實裝可單人挑戰的團隊副本- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Lc2lheE5BcEl0YVR4SXljMjJKenhOWENpX1FuYU8xRzlQUlh5ZThCb3VKVDU1dHRqZXdoRkJfOTk5VjA3Yjl0cEIzZjlKTjRjeXg0b3oyS3g?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T12:21:28Z"
+      "published_at": "2026-12-18T10:48:42Z"
     },
     {
-      "title": "《異星遺航》搶先體驗首次大型更新上線 開放第 4 種天梭艇「偵察天梭艇」",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwTTRQNnI4cDVfSU5wSkdNLTJkc0puRDY1ZERiZ3RFNUNrc2JQOEZObXR2TG9YWjdlZ1Rfb0hQWlhrSFA5dS1iYUpwUlRCU21TUkpxaTh5Zmg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "台灣個人開發者打造《邊境工廠》展開搶先體驗支援線上多人合作- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0QlJHQzlZR0tER1BUOVRTblFIUmtkS1NHak1lMHlOMU1xQS16UE9iMm1RbmM4RW84X1lJRDYtQVVUSTlVZW9jVVdGTVhwdGl1SGhPZFluclk?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T08:58:03Z"
+      "published_at": "2026-12-18T10:48:46Z"
     },
     {
-      "title": "Google Finance iOS應用全球上線，此前已於6月推出Android版",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVlJFOTN1S1pLMmFrTWx2T3ZWVXBhR19IMEFyUXJzbXoxbXQ1eUxYUW5wVkNkY2tPNnZ3bXUwLVVXRVV3b1lfQVlnSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "文藝復興！經典校園戀愛《落櫻散華抄 Re:Member》官網上線 網：青春都回來了",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JWXBXM0pybm53aVQtVWF1ckpFT0M4ZXptUno3MmpJa1M0MjRTTWpQX1hpV2JHNGNVdTF2cGlXVElBQVo2MXV3U3VrUjNpNEQ5Slp0Q1h5ZUZNUVhycDNJMW84UkY2U0xoaVh1cWRuLUt4cWp4NThhZzJSZ1fSAV9BVV95cUxONUYybXE1ZGREemMtYko3MDI2N3RwaDVwWDNWVTQxbzFsdk40WHBxVWNZd3NISFpKdUJ1OXFEU01rWmdiV3VOOEVjcHNrdi1kcWVlYzRnTWJNdzJZSkE2RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T02:05:06Z"
+      "published_at": "2026-12-18T08:31:40Z"
     },
     {
-      "title": "幾乎不含鐵的恆星DESI 1917鋇含量卻超出超新星模型預期",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ093NThUbXR0WlNPY3NkaFdEdkpScVRSeUwxekR3WDR4dTRqWVA3bHN6T1UtcjBpOUhGcmtYQzNpUDVoeTAwclBJbU0tVmdqZzdSYVp0X3k3b0c0Vk16bXpjRU5wR0hMd1dtakhZVnA3VXZxaVRNckxzTDJVRWlVSS1BZjBwZFhpUU5oS0dNV0ROdWNhem1kb2VkY0FCb1daVDFfeVpBUXQyNlJNbnVCSk5uREV5Z2lRaHhId3R2SUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "IzanagiGames 成立 10 週年 《秋葉原迷蹤》《雨魂》等舉辦歷來最大折扣活動",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREJpQXk4dlR4cjlsUVd2QzRoU3o1UjV2NEtwdjZ0NnZVcHdDZzd6bXBzZmtsTDBuTmpjdDM2OUtZN2RaU3NnN0ptX2tkckRWRXo1MjlyQ1k1RGhRUkVoS0tycElrLXJqMEhKM0pJWVFVTTV4ZnBIOXplT2dnbG12ZmJObXk?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T13:12:36Z"
-    },
-    {
-      "title": "銀河系最重的休眠黑洞，可能來自銀河系最古老恆星群",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUGtzMTQxejh1S1IxcTd6RUpxY1l4aGJldUlHOWJ5aFgwWENQXy1hVGFrSXRNSDFTN2pmcTRfdFdqT3B1RERaMjNkYWxBajdYRXV1QzQzZ3l2U2NSck04OWxRVlN2Z3pmX3VvNQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T09:31:55Z"
-    },
-    {
-      "title": "一戰生存恐怖《戰壕驚魂：導演剪輯版》全平台推出Steam 版同步更新v2.2 版《CONSCRIPT》",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PZXd4Mm9qZmREdnV4WVByZEJqUnZnS3FjYmhmdU5EcGNPRmJlRktjVW1wTWRfQlBOcjdPWmxPODVNTUR6cm9IS0Vub2g0TDdXTHpJRkpmeUM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T09:55:03Z"
-    },
-    {
-      "title": "STORYTACO 攜手韓國健身網紅金雞蛋拓展遊戲發行版圖新作《Only Squat!》Steam商店頁面公開",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM1hnMUJPS3JGbFJ5ZlNfREtjVVM1aVYyUHhBZG4wVWx4b1RleXlrMW1Tc1k1WDRfblhuMmYxNUJuSENQVVhnZGNGOUVXUG9uMWx1OTc4aHdEOGFWS2xvblhpaldZVUdGeUtUNEJyVmFMNjUtaXZPU05XSWxPT0FCS2MzLW90QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T07:06:57Z"
+      "published_at": "2026-12-18T08:43:38Z"
     },
     {
       "title": "一日限免趕緊領！Epic 平台祭出有料農場經營《沙石鎮時光》拯救荒漠小鎮，至 12月19日前截止",
@@ -208,43 +214,55 @@
       "published_at": "2026-12-18T02:33:45Z"
     },
     {
-      "title": "IzanagiGames 成立 10 週年 《秋葉原迷蹤》《雨魂》等舉辦歷來最大折扣活動",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xR2ktOWIybmk4eXA4SWFMNFFyclVOUW9yS0dSMTl3SXZfY2p5eVJySTRKZ0pZaWpvanhuNGROQ0tvQ0tjRUprQm5MbzFyZ1kwQXRhdEZtV1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "幾乎不含鐵的恆星DESI 1917鋇含量卻超出超新星模型預期",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ093NThUbXR0WlNPY3NkaFdEdkpScVRSeUwxekR3WDR4dTRqWVA3bHN6T1UtcjBpOUhGcmtYQzNpUDVoeTAwclBJbU0tVmdqZzdSYVp0X3k3b0c0Vk16bXpjRU5wR0hMd1dtakhZVnA3VXZxaVRNckxzTDJVRWlVSS1BZjBwZFhpUU5oS0dNV0ROdWNhem1kb2VkY0FCb1daVDFfeVpBUXQyNlJNbnVCSk5uREV5Z2lRaHhId3R2SUE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T08:43:38Z"
+      "published_at": "2026-12-18T13:12:36Z"
     },
     {
-      "title": "政策大轉彎！Bungie《失落星船：馬拉松》將於明年3月推出免費版",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hc01ZMmNvMEtQcnV0WWRZbWJjS1hPM1pCSUNLel9KZ21EMElrTmdKS2NhaVFMUm51SFJ5RXcyWmpQX0FTYW45Q19qYWZRSU9uU0VvekRYUkVMZWZ1d1dsUGo0c2l4dXNNVkhyeXNYTkk5UDNZV0xpUVd6bEY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hCX1dFLVhOZmc2dGNrNkIwMzBRZmFrdjR4RzEwTElnVTBhQU5SbTZNSkhPMU0zX3BNcEFyOTNOdnQtRmJvd2dHb1I5blAzckNjTnpHNGdvNjBpNFZ3MFF0RV9mRHAyX0pMSThZOHFzc0lQY1dWcXJ2WV9nUmRHQkhSQktuVUNL?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T04:34:28Z"
+      "published_at": "2026-12-18T16:07:49Z"
     },
     {
-      "title": "宇宙僅約22億歲，發現迄今最遙遠的大質量星系團",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94MGEwSk9iblBTdlZVRFlGM3ItUk1GUG5FZE55MDU5NF95RDd6Y0pLMTFCZE9EMm04MkZ6M01XQTNhdW81NVhFbHVNUTd3OFdLOTBYSkxRcnRfRlYxTzRnVDRJLW1vcmdMTzBWblpTOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google Finance iOS應用全球上線，此前已於6月推出Android版",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVlJFOTN1S1pLMmFrTWx2T3ZWVXBhR19IMEFyUXJzbXoxbXQ1eUxYUW5wVkNkY2tPNnZ3bXUwLVVXRVV3b1lfQVlnSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T10:36:39Z"
+      "published_at": "2026-12-18T02:05:06Z"
     },
     {
-      "title": "《底特律：變人》Steam 冬季特賣 1 折 促銷至 2027 年 1 月 4 日",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uQWhCbndzV1lRU1ZSMUFtTTNzWWJxWU9KaTNJeWliUVYxTUFvTmd4UVNnRVVpRS1RcjRMbjNLbV91T0lPYlRWXy1SSWVTMDRYbmJHb1JXdmhFZi0xb2hSTkdEZVFxYjdxY0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Steam限免：《吸血鬼倖存者》開發商派對新作《Vampire Party》48小時限時免費拿大蒜石頭砸朋友",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0gzN3pqa1YyN2EySUV3VWc2X3BRSGlzdGFIZjMwSFJEVXhyNi1LOGlCNDRxcXVlbThNTzUxQ1VyWEdCV1lpLXI1Z0VvRmxGaG9WejB6cnNQY3B1MFFyYnJ0SzBVblYxU0pLVG1uaXJ3S2dPQ2JncmpNUmJTOWdSdnJGOVdSaTdCVFJhR09STXZwM3FJQUwwOS1NR2lHMzYzOUNOSmVZb25QckxNSGFBMllhMG9LWVhyWnVPQWlhWC1EdHpPVGVpQ3hYY3Q2X3U0X2Rr?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T06:20:00Z"
+      "published_at": "2026-12-18T17:31:10Z"
     },
     {
-      "title": "進化的是，破壞的美學。 風格華麗的槍戰動作遊戲《GUNGRAVE G.O.R.E: BLOOD HEAT》 即將在2027年3月25日（四）發售！",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YRnhHQzQ4NWhpUFNQcXdqbWphdVVJTGt6M1c5REFlWHoxcHNPQllqQ1NxSW1CTGhEMjhYQWtZUTRCVUJlRGgxNWJfR3FDa0RPeHBOM0dhaHlISHVxVzF1TENOVldEYXNl?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "銀河系最重的休眠黑洞，可能來自銀河系最古老恆星群",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUGtzMTQxejh1S1IxcTd6RUpxY1l4aGJldUlHOWJ5aFgwWENQXy1hVGFrSXRNSDFTN2pmcTRfdFdqT3B1RERaMjNkYWxBajdYRXV1QzQzZ3l2U2NSck04OWxRVlN2Z3pmX3VvNQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T07:21:21Z"
-    },
-    {
-      "title": "《阿索拉：星之祈願》公開由巫女組成的社群「秀凜學院次期幹部會」情報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pWEhEcVNqUHZPdVJOVFh1RWF2UGExejRzckhqZjhKNEFYbzk0S2N5MUwzUXVYczZmYVBjZEFZeERwV0N5RTVDNHIwcTNfTHY1ajM3eTY3bHA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News AI / Tech",
-      "published_at": "2026-12-18T02:09:24Z"
+      "published_at": "2026-12-18T09:31:55Z"
     }
   ],
   "usa": [
+    {
+      "title": "盧特尼克聽證多次點名台灣：中國若攻台 美國就麻煩大了",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNTDZ2eXRDNzI4dVFaa0tWX3ZlNFZyaXQwSmV0WTNfVG52R05iY0tSbU5SUEhGVmtvenlSSkZ4UlJ1NGRJdXdReE9fQ0FDakMxM3ExQVNqZ2xCOHhMOERqRWVCbWdTOXQyX1l4QVVRMXl6QTJqQndSVlZsQWpjMzg3cWtrdlVQb1B3OHlaeXI0QzBEdks5aWxQVFhORXUtc253OERHeDFoVGlDQWllWGVEV1Z1X3VpMmdTemhnV2xrS213c1FITWFMMHJpbmxXdFhxYlhod0E0MlV0UTktN21GdFhKM3JReVJLeGFzWlR6SkZXaUtjSkFZTU55MllON2dmb0QyYl90UnFEdkFIS1lKZEM2Uk5YVGFUSjJNMGRHaEoxcFo4M0t0ejF5QkZRbzVrRnktMDNtSW5FeXlzcXBIT3haRnRaaVQxLXdJa2hfVks1ZmFfWV9LQjNFRUN1R3F4aV8zR210TXBhenlxZHNWSEZfVHZYX1gtZlpZM1hR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News USA",
+      "published_at": "2026-12-17T21:15:55Z"
+    },
+    {
+      "title": "美國會作證 盧特尼克多次提台灣…還預料黃樂很快被起訴",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JM1U4cGxQMEIxd3FNU3JSVTVCUk9IYUNsTE1BUVpOcnR4SUo1d1pOdGJPZnF2UXVVLTJOaUx1bUdWa0VrWmZhM1c4WlJQNnQyZ3Rn0gFYQVVfeXFMTTJfUVhPVTZiRXVxWXBzRGdVS0s5c2NKaTUyanN6V0hwUjN3MUxBS211a0pxbVpJQXVTbm40MDg5UU9saHprbWItLVBmeEpiblJ4OU1MQlQzSw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News USA",
+      "published_at": "2026-12-17T23:00:00Z"
+    },
+    {
+      "title": "美國商務部長赴參院作證稱輝達晶片流入中國、黃樂會被起訴| 國際",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yekhrRjV3dmlYQ283Uk82djFiSG0xRE5GNXQ5blRCNmZsOFJMMUdSNzVnNlNnb050SjN4MUtBaXM5QnFMMk5Ed3g1U29RZXNjZlNDUllOQmtDZUxteDdj?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News USA",
+      "published_at": "2026-12-17T15:19:00Z"
+    },
     {
       "title": "特朗普的否決被美國國會推翻了",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZV9uOUZkQjZFajA1Ql80ZDNCUEhCb0lJdTAwVzNjX1dUWk03cjVETllpdVAyaVFHbVg5S1A2anF3U1ZUeW5Na2YwdzJNZVM0ZkpoTWlPR05laDJvdnBpc1EwN1M5WjBVTW5tYWM2aTNLOU1ZaVJOUUQ5enNmM2ZTOWhtM3J3M3h1OTQ1V2hQb0tTb3dodmd6Zno3clJoWkllOUNaSnlXNDV3aGRjQVNIdlF4eURIY1dKcjRaZ044Q1hsQk90OEtfSl96QVJQdDNKblRyUjIwcVdhdHpxcE9EemE2dzNBUVRrRklDTVY2RVI3NHJqTFo2ZVhmODFZd0RFd2lKdUxzZw?oc=5&hl=en-US&gl=US&ceid=US:en",
@@ -264,78 +282,36 @@
       "published_at": "2026-12-18T08:45:54Z"
     },
     {
-      "title": "盧特尼克聽證多次點名台灣：中國若攻台 美國就麻煩大了",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNTDZ2eXRDNzI4dVFaa0tWX3ZlNFZyaXQwSmV0WTNfVG52R05iY0tSbU5SUEhGVmtvenlSSkZ4UlJ1NGRJdXdReE9fQ0FDakMxM3ExQVNqZ2xCOHhMOERqRWVCbWdTOXQyX1l4QVVRMXl6QTJqQndSVlZsQWpjMzg3cWtrdlVQb1B3OHlaeXI0QzBEdks5aWxQVFhORXUtc253OERHeDFoVGlDQWllWGVEV1Z1X3VpMmdTemhnV2xrS213c1FITWFMMHJpbmxXdFhxYlhod0E0MlV0UTktN21GdFhKM3JReVJLeGFzWlR6SkZXaUtjSkFZTU55MllON2dmb0QyYl90UnFEdkFIS1lKZEM2Uk5YVGFUSjJNMGRHaEoxcFo4M0t0ejF5QkZRbzVrRnktMDNtSW5FeXlzcXBIT3haRnRaaVQxLXdJa2hfVks1ZmFfWV9LQjNFRUN1R3F4aV8zR210TXBhenlxZHNWSEZfVHZYX1gtZlpZM1hR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNWFRueElUdmZMQm5uMVFJRlNfT1NtMVNDblg0QlJ0dTN3ZF9SazVKWmxVNUNGVk5idXhrQWdFREN2cGlaYl80V3pOdjM0ZjJCTzRiZXR2dzkxSFdUaU1VMDVDbkNsUmFSOE1NQnFaLTBaMnE2MzU4am4tM2FkMnU4VnZaaDR4N1ZnejQtOWttV2EwMGlQdVdvazJ0VnZVOV84OWNPX1IyaFQwMUszblVkdVhOZHlZUktOSjlxQjZaYlBrUkdSVmZEZVd4Z3dOU2ZFWURCVGRFRkpDWkQ1dVhMZlNGMGxGcjdpQi1uYmhtdjk1TGdPa2wzbS1NM0hzSDBJSjlvNnVUU21RSWVZdzJrQnE3N1ZCYVFUbUtOeElHMWR2bkVFTmZ4NGc2WDBfeXFHOGIxdmV5Ul9oa0k4YUJkVEFuTldGaFdhQkh6bFVCT1l6UURhWXdvdEM2S2RHOGRabThlOWtsdUk4dTZfdndoTHpsNUNqOGxxRGQxY3pjbVpoMGtnWDFJZGpoVzRjZjYwT1pDeU1ESXVpYmhHTnNyU0NncmhjNmhqSVhn?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News USA",
-      "published_at": "2026-12-17T21:15:55Z"
+      "published_at": "2026-12-18T18:59:35Z"
     },
     {
-      "title": "美國會作證盧特尼克多次提台灣…還預料黃樂很快被起訴| 黃仁勳回歸輝達| 全球",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JM1U4cGxQMEIxd3FNU3JSVTVCUk9IYUNsTE1BUVpOcnR4SUo1d1pOdGJPZnF2UXVVLTJOaUx1bUdWa0VrWmZhM1c4WlJQNnQyZ3Rn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OZ0RmTFdYMzdsQ1NSOHVPTTY2ZUpRMVlmT2VzMmZUdk1sLWM1OGhTWmFEM0p2amtNcTZFZGtqaFk3Mm84YUZtNEJhMm5kNHllUV83S3lmeGlwQ3lRT3Bj0gFkQVVfeXFMTmVPWF9XdnQxa2xIdmFiSkItUVU2blJnbHpWamhoN1p3MDNadmNYNnl6Zk5sYzEwNkFLQWxIQzZzUlBSMldVRGl1TGR4YkQxV1RFd2x6aXlpc2hmVjM2VlM0U05ubg?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News USA",
-      "published_at": "2026-12-17T23:00:00Z"
+      "published_at": "2026-12-17T08:18:48Z"
     },
     {
-      "title": "美國商務部長赴參院作證稱輝達晶片流入中國、黃樂會被起訴| 國際",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yekhrRjV3dmlYQ283Uk82djFiSG0xRE5GNXQ5blRCNmZsOFJMMUdSNzVnNlNnb050SjN4MUtBaXM5QnFMMk5Ed3g1U29RZXNjZlNDUllOQmtDZUxteDdj?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "美銀行業遭AI網攻 中國大陸被點名",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzdnR6ZS0zN2lKUkM4TzYwQkdZQ0FxU3dtX0pFU2dscnlVWmJNQl9tTVRQNmtxeHZWX3pmQUxuaElLd05yaHBkR0NRelI0Q1pz?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News USA",
-      "published_at": "2026-12-17T15:19:00Z"
+      "published_at": "2026-12-18T18:26:13Z"
     },
     {
-      "title": "美國解除巨大進口限制！退還移工費用花1億元 背後還有這些代價",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNZGNuMjRIcGFBMEhMUy1nUldWV1ZhdWl1elFCbS1qQjY2UmxIbFhVcXoyc1JDRkpFS0h4a19iaUpRSWxib3dVa0sxWExfX1RhdWVmQnJnM3pQZ9IBX0FVX3lxTE53dWloMFptSnV1aHlfVmJ5aFNjX1ZCNEdKRkFoc1oxeTRSQnBrc0t3TS1IWDlrTS1xNWsxdk1DdUxEZFBDZ25qenZCZ1J4UWpUdDkzUl9kTDFhTFQ0WmFF?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "輝達晶片出貨恐卡關！美國新規上路 經銷商：小批機櫃採購期拉長5成",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84NkJMeHFBNkdGOWlQQmI4bmNCbXJFY1BZV3loMngtNXpRZ3Jmenloa0JZeUlEcnA5cHVuZ2lidWZPNE1nZDJUb0tjeXVOaDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News USA",
-      "published_at": "2026-12-18T12:39:37Z"
-    },
-    {
-      "title": "美國CBP正式撤除巨大銷美暫扣令！股價跳空鎖漲停 經部發4點聲明",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNbTFHOG94T0dGQU5zRGljREFyRENZUG9ITF9ad2pqd01uaS11dWdPM0RFVlRseHVTZzd6YVoyVEx2dXZZak9hVmoyNktQZFJuczN0UThDdkdwazY5UGpHMHRDVnRydkJKamRhT3pURHRKVmQtdE5NX3BwbTREODRMWUg1TXVSZTN5RHpsTXIyM01uZEh3aXNMV3RMWWFqMnZpRlk5LWRBLXl0Sks3SERkQkM5QkYxb1ZQX1JMcF9JZUNnQWZLSFpaZmJkRkdOSTlHdzVxb0lLSm5rcGFfdkJWNlJXd1RJR3k0TXg0NG5lamxhTGJJeF9VeHR5TFprbFpWbFBNT0RPTlRLbDhZRFdsbjMwd2V6NnNUYlVVSlVqRWRHLUVabFNDQjlzV1hWRjhreGEwMkJFSHNoOWZCbGU4QklVZHFxWE53SE5aenpMWEktcUZ2cnk4VS03Y1c3ZHdNc2ZLemZIZFpyMXJ3clJnVlhSSmxZZG82LXREbTFzRVRCYjFMazlPbmQ5VVl3R0RfTkNHekpYbnRVcDg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News USA",
-      "published_at": "2026-12-17T02:59:01Z"
-    },
-    {
-      "title": "巨大苦日子結束！美國禁令解封股價跳空漲停美利達同步飆漲- 證券",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUU4zNVhnWDNlU2JzVV9VdXNsNk9DQ2J6Sk5BWkN3RDVMQnlhbm5MZjloSWx6dEhobS1HTG1Yam1nVm8wUjhxU1FkSTNPZlF1OUYwaTNRZGdCNHY3YV9r?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News USA",
-      "published_at": "2026-12-17T01:53:00Z"
-    },
-    {
-      "title": "川普要製造業回美國！保溫杯廠搬回美國 竟還得靠中國工程師救援",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xMkg5VHNCN21Eb2ZGUTVOdXNQdE4wMG5hOUplYUxlRE53aEZKNFluUjFtdkJXREluQ1laZFIyY0NrenYySnhkVnZ0THdkZjVXWm9YdlBaWWpnd9IBX0FVX3lxTE5nblRvUFlid3VVZkR5MzBxZ1VMQUF2dko5bm9scWtjbkdYbmNuV1RRelhqbEpWODNwX1YtZVdOd2lFeWlhQm5FM0JnZkF3R2d6WEVuUVpHQjZyRzRFVVNz?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News USA",
-      "published_at": "2026-12-18T13:20:05Z"
+      "published_at": "2026-12-18T13:56:32Z"
     }
   ],
   "taiwan": [
     {
-      "title": "焊接船板疑釀意外…宜陽軍艦船艙冒濃煙 39歲上士送醫不治",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xSXBJUzYxVDF5bTBIdms1TkIyODNfUmJVM05FMW1lT1ZaNjVKOXZoMlZWRklTZVkwQkRJbWhzdnVjcHJnbTBmdk1wbF9BdnlETXfSAVdBVV95cUxOaGgxbnNHRWZ1T2UweDI4aG8xb0RmcVJ0MlJ6b1YzUWt1ai15Z0Jvb2h2anZpYWVUcDlOTC1YWmhRcWdycWgya3dTVE1IOWtZVXFtSnlEZWs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "週六白天北部變天！入夜迎入冬最強冷氣團 溼冷到週二",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2blhQcGhhTFlnYTJubFdYamNkeWJSUjRfUEZCYThsWGRTZzJJWVFSNmhBeEFqaUc4eDdQNV9JaHl0RnJnRkh0Rk9VWW9BYjQ2SnNKU3R1M1JsTE5xOXpNVkxva3DSAWpBVV95cUxOTTFzanZ1MFd3ek1IVXQyUlV5LWdZZzVZa2NGcGVBM0lIQU5RbDBXcm1BYTdldVR4U0pyQjJpWVlIMy14VktjUXM3QUd5RTU1VGpyQVA4aXJzZEcwWTlIZDREQ01EcVRVY25R?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Taiwan",
-      "published_at": "2026-12-18T12:02:50Z"
-    },
-    {
-      "title": "不忍了！王義川點名查黃國昌、翁曉玲任教大學資料：公文一字不改",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXTTdyell0S3JKaVpTOFYxVGRZUThKUU5LbmM3Tk5SZXpaOGw1aFhndHJpam5HaVBHRmt6NG15bXNseUZxclBiZjl4bzE3TVp1WTZGVUxqVWFPSXdua19NVUY4YlljVi1JdWfSAW9BVV95cUxQTVdNa1JRQ1p4eGNNa19qQUpQVkhfTGI1VTI0TFhFUy1IcnF5VXhPV0xTS1puZ1FrNHN1Q3NzeDVySF9UdVl5bTNRTWotSkdsMjBDTDk1LXhSRHlKbkprTENEaEhNWFQ5aFpxNFNXVzg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Taiwan",
-      "published_at": "2026-12-18T09:57:12Z"
-    },
-    {
-      "title": "明天天氣鋒面通過中部以北有雨 晚間冷氣團南下 21日入夜至22日清晨低溫探11℃",
-      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQeGk0c3BnMmF0VjRfbExjNjBicUlLM2s4bkxnRlBTQkxPQWV4a3VXTFkxb1Vlek5Nd2thMjY3RlB6bXBFZUJuOGpmUlBEZXhScUgwMHUwbnF2bF9FMEtPS016TGM0VHRhQXVLOEo2bmxTNVNadGp6NmdtTzZ1cW1HVXJyTWE1aGdFVjZ2eXVRWldVTHN5eTlCSkpuM0RKQnhhWk5UYUR0bmdMa3Vic2dsVFRqQmVkSFQtOEVTUDBpcTdqRU9PV3llVEJLOGZpQmlQTTNMUXJGbFpWZk9MZmp6LUJFdHNpM3VYRmN3UnNnRmNab3VfUENnRlZWdGdETkFkb01PcW5pQjB4Sk5TQzhfRXZhWlRDZTVRcTBfdWZpdURhYlItZzE0dWxUa3poUFpreXYtbXgzeWZfUXN1bnVBMVJ5cGdubzBZQTJBUVNzSE9EMktfM3hLcmowZThoSlVCdXZzMUk5WmR5Q0hlUThSRGRjSGs3dmIwUE1sVVVybVhXVVhyS182SXpVWm5jbndvZjJRLWRJam5NRktoRFBnSnVhMFlaclllS0RPSmM2eDZfMHk1M3AtaHA3UVJqcWlKYW8yNWI2cTBHbGNORjJIaXRDTjFiSFlQeGFQckhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Taiwan",
-      "published_at": "2026-12-18T10:13:01Z"
-    },
-    {
-      "title": "昨會面約1小時與鄭麗文談什麼？ 蔣萬安曝給3建議",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DeC0xLW81cWlYYV9CZEJvNHFuNXpBTVltTE9UV2xIZF9kcl9ILUNxVm5xcGdXNnl4MVo5VUFHVzFIa3F5bjU2dUJWRi1ObnlD0gFWQVVfeXFMTXRUaEpqcDY2RDhlZ2ZXSEp2cmJlRGhoSC1oVWhwbldQN09mTUhydEd6WGc3QjE5MzZ1c3duaEhOY0JPYkdFZ01JLXpSdFBSNTFjaXVDQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Taiwan",
-      "published_at": "2026-12-18T10:25:58Z"
-    },
-    {
-      "title": "廈門翔安機場「兩地共用」？交部：不存在金廈共用議題",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORElXbVoxd0FjVkpJdFFsUXRCLU44cVMxSFpsTjNpUjBiN1FNRzZwREpFV3FBQndINGZFbmRrb2pONTBCTDVzUTlMdVlYOHRkQVR2ZUwtTEJYT3BneVcwRGVoMjE5NlVrYzBFV25kNGJVMkJCS3FkT012TGlsOU8tNVlxWU04dzJ1V1Y3MnM1Z3lxUERHbThIOHdtak5xZjlKclBSeWlacXR1M1FPQ0VsbXljN1dROURJSDlkaFdBQ251M1l5TXk1WDVUWlFrNmZRczFFaEwzTGVyVE5TZHk4VXllZWM5TmFGancwYVU5T3BtOWR0M0xuekFkU1gxbS1hSDA5UTkwZ29ISkpnZnNYck95b3Z5RmJJRGFrYXc2bkZJd08zWk9Vb3hHR1lYeFRGV0ZXTW91dTNFUFlUSTI3SGZGMGE5NlZaTVpvSmlXVVJvRDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Taiwan",
-      "published_at": "2026-12-17T23:07:22Z"
+      "published_at": "2026-12-18T10:27:05Z"
     },
     {
       "title": "白黨團喊查曠世智能案 蘇巧慧開嗆：那盧秀燕、蔣萬安豈不是要抓去關？",
@@ -344,10 +320,28 @@
       "published_at": "2026-12-18T06:05:00Z"
     },
     {
-      "title": "突喊「鄭麗文可以成為總統候選人」！傅崐萁：只要願意表態都希望給機會",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vV29sR0dBNExIU1RSUGs4RFpsVFZUcU1fY2Jmc0hsWUppenBWV3AzTUZtdWU5bWVmSmVwdkVCNlQwbThkT0NGM9IBTEFVX3lxTE9rQVQ0UC1MUE95cm1yYzJfa2l1b2NOdnM3ck4xMERoYnp2REZiTlNPWE45TVQtTXdkZU4xSlpLWU82N09BSTVoeFJ5N08?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "國民黨團+盧秀燕對抗鄭麗文1人 沈富雄：藍委命快沒了",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LbUdpSm4yMFNZaV82QlJLNWNxNlRCWms4RlZTV08xT3lxQXVBempVbnZxZjNuSHBYbkZvbnE5a1RBcHNGdEpPTE9VajRvQ3ltSTN1ZURBNVY5S2lUVUkwWmtJYy1UanRPYUHSAW9BVV95cUxNMVBiazZISE9EVGdQaEhSUmZISy1oR29aODZfOEF6NXRoSE9sRXNIQUI1U0lCTDFqRmRJVjM0bWluTU9KdEtWaG1KNDA2VGJxbXBuZFJVQnMyWlFqc2VGZFRtSEpoczB0VDhRX2NGM0U?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Taiwan",
-      "published_at": "2026-12-18T04:21:00Z"
+      "published_at": "2026-12-18T15:26:45Z"
+    },
+    {
+      "title": "獨家／沒地點、沒時間、沒表單！美光桃園工會會員退會卡關 基層無奈求助無門",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRnJTS2RJRWhfV0stNGhEclJBbkdqa0NBREZUTjdoUnl6cGZWQzg0T2dHVUhEWUZDVDhON1lURU4yTnR6eXNXR0czSHVTa2NwbjE5VF9KS2ZhSUNMal9hdjhrQVBlTzE2RzdTY2RYNm5lMVF5MXlSR0F1ZGVjNWJ0ZjhoTkVIcDZBVFRKZmJqSEV4bWJXQmcwTmppclNVYTF1Vnh3WVVYaExRcFQtdzExbDlaNzZGU041amt4d2NuV3c1anhGQUQzQ2FCU0FvaE0tOUpXUGU2NlJ0VlRLc2VBTG5ZdWFhc2VkM2d3bXZSZDRsQUVaaXhleG8zcndfVFNLeFJxT2dmMGhjMzkybWkxdDUxcEVmYWdrSnQwbDFmUWNHY1FCaHJMZEZKN2pjX0xsbDIzbkJPOUNPNkh2cldwWGpER19KMGNlVHZtWlBSWnlpZ21HWFZIOGx4LWFKS1dyaXkzekdIamNfbFpo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Taiwan",
+      "published_at": "2026-12-18T02:31:19Z"
+    },
+    {
+      "title": "行政院拍板中正紀念堂轉型「民主教育園區」 蔣萬安說話了",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbVV3Y2pnUHZzajdwb3lMN1RMUGp4bG0yMzhSRTJQZmhzOUU4U0FFMmd3WW5IUTc3WVk2ZDV6YUdVeUZFc3haSEVuUFk5T3Rr0gFWQVVfeXFMUGcwSUlGOVVBN0xMVzczeUlrYVlmaV9tcFZMUVhIVUZBX0pieHlISmdVbkM1OGJuLTFJMFpYdG5DUS0zNzViWTNFQTN3VDZQQ0U4VjhQc1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Taiwan",
+      "published_at": "2026-12-18T10:50:37Z"
+    },
+    {
+      "title": "8席立委補選明年3/13投開票| 政治",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSVNuX0Q2dmM0TEFraksyUTdwN1lSZlBpZ1FNR1lNVlhYSG8tZl9zWkVFMTUya3diNlp0OXdIbTBacE5iS2p1Zk9sNGxwemRzY0hTOXdSWHNzeTZibVo0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Taiwan",
+      "published_at": "2026-12-18T08:04:00Z"
     },
     {
       "title": "快訊／台南殺警案二審逆轉！55刀奪兩命 林信吾逃死改判無期徒刑",
@@ -356,16 +350,22 @@
       "published_at": "2026-12-18T01:39:00Z"
     },
     {
+      "title": "高鐵現役700T列車7年後淘汰 後繼車日本「S0系」曝光",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVzRuUmpfWlIyQ0I1eWpwOHExeGprTGhhZWZ5TXhyV1ZUc1RnX20wbEdxTFNnbW8wU2YyU21rMjQtUVY0MEtaNExseUFGM20wUFoxLVB5QXQzR21rZkNQZ01wOGPSAWpBVV95cUxQVUNtM1VBZWE3S3U1ZXpPR0VrTFFVam5La1hvQTBDem52MUVXTFVHdF9GZ2VQWVF4Y3J3V2xaWjdBTlJuSWxHSGZsVDN6UDY4NU8zdGtmQjRRd0F1OVZnNzQtdldkdEZ5cXNn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Taiwan",
+      "published_at": "2026-12-18T09:35:01Z"
+    },
+    {
       "title": "首例本土茲卡足跡遍及4處 疾管署發布醫界通函",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPMmo1UmZwTkNRWlVGWEl6WGtxUnZwY2llbWR3cm1LbFdxWmpNeTJYMDNXamdLUE50czlCbnZOSHBmdmFXNGVoN3VmRzloNDEtU3hYTWE3Q0ZtQ0E5aW5UcEx6SnBzeW9wZUp0SURhdjZ1RTkzeEt5V25iNmtpYWRIT0pwYnlwOFNGQVh6RGI5cDZvclNIOUNteXRfbzFzWC1Obnp2SzVyTENEcjRtUmI1UXFvV1pSX0JxbktMZ0Z4dTgySkxPMV8yZmZKRExFR3N1bjc3SFRSRTJfU1h5OEphOUM1bUV6cFV1WXZuN0hOWmNqaGtaWmxnU0dtZnZWSjhjSkhXbk5TalRuQVNETlRUc2RDUnNtdk1tNkdhdG5XUWVQSlVVaFhQREZuSmJGSk9wZlhGeUtEalhxbWQ5RW1KMXhtd29RZw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Taiwan",
       "published_at": "2026-12-18T08:23:26Z"
     },
     {
-      "title": "8席立委補選日期出爐！明年3月13日投票 預計12月29日發布選舉公告",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55Um13VVNaNVBqVVJwZWNDNGFqc3lTUU9oUDdWNUtUNFNmV3MyLWVhNFZQNUpjRlZHUU04M1ZHMjd6di1WcmY5WTJsU3V5S1kzaExz0gFYQVVfeXFMT3pVTm1hUjg0YWZjZDhkRUVqSWc5ZFFRUVJtZHh5R1MzcE5qWGdlcVpLU21xNnNyT0RETF9ka3Z4TFV1NFgyVXh3bk96UjhLQ01QdnJBdFFvWA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "移工失聯雇主不能解約？勞動部駁斥：無故連續曠職3天可終止契約",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPNTdIVDFVbWxnNE9kQk9sUXU5aERQdkhGZFVFMmhNWDMyYjZDdXprVWNGU1M1UkUtZW4tWWJwSC1oSWtLQUx0anB1M2Yyd3pfLVJnT1BJbklwbktSZHVsb2x4RjRwclBXelRkbzdPRG80THZCMDBCdEhOX2pDV0JLLXNmcG5GcjRlRmZBTk1VcmllZEJaaWpRbDdod0FaSnY5cFRmYldfZFF3SEhvV25XTjVXZ2I2eVM4Xzk5MTBDc003SXk5VExCZTVxY0NaMTlUMUt1SHFLRV9xcmJraE9nZDVYb1JDYUVDZVN5THg4Und5OUtLYXlab2h4clJCTnNxY2UtS05iam1HMEF3a2RnS3dJeFZEdUN4dVpJN2RYUjZfbEZNRmtNQTEtMGZMWGZjcFY0T1h1TVlfWHZCT1ZnZ3ozdjJWcUJ4R2VPYjZnVTVaZHI2NUYyeXY1RlNST3VkWVIxNDZUb2U0SlZ5V0hiWnhQeVZEdEtSblRfbjBwS0FBV2V3V0tTZDdncHZuR01kVnFjNThTMVpPTk1CdXhVY3BVODBIcU1uQnBfdWRpbUFOTE1XZ0RWUA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Taiwan",
-      "published_at": "2026-12-18T11:00:08Z"
+      "published_at": "2026-12-18T08:15:25Z"
     }
   ],
   "health": [
@@ -376,28 +376,22 @@
       "published_at": "2026-12-18T09:57:09Z"
     },
     {
-      "title": "59歲測出生理年齡僅21歲、自曝0根白髮！牛津長壽計畫創辦人Leslie Kenny公開5個抗老習慣，平常都吃些什麼？",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hcWhYa3FPOWVlX3djOERDQkhyTnNOMnBldDJUV1dHbUxIRzdib244aWpIRXFZdU5UOFVoVm1sOFZYZTlWRXIybTF0RERodlZXNk15LXFCTk14UXBJbVVhSG9PZ201LWJFSFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "美國麻疹疫情擴散全美逼近八千例 威斯康辛與賓州重災難辨高峰 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUU1LMlVyVHc3cWtidEotam0tQnZFNWtvVnhGTFA4bVFKeF95eHRQTnNaaFlRY0lLMnlTT09KWW41TXd6VUZIWmNwa0ZzZGgyYkh4Z2tUMFFEX2djZWhPZkVMa08zcTFoZE5qdGZmbEtlcjFEajRLTVBObVJIZ1NGdzJFVl9YX0o2aFFMMm5yZmlYYmFxY0E4TkFGTDJKbE9vdXZ2YXhGUk81TEQ5bFQ5eXpZUnMzTi1NT01lcmpTMC1uUnpHSjFKZHcxSkpub1NMVWpwTjNjeUF1Uk5hNUN1ODNBWlhTOE5SWXpLMWdaWnZUcDVHX3g5Zm9fdzVsbGNCOVNzaUxtajh4SThJN2djaWQ5eGlPZW9taUpNR2tnOHM3bmFWVF96MkZEbUxadFYzTkptN3RXekdlY3FSNXVyYTNoaE5mOXFB?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Health / Medical",
-      "published_at": "2026-12-18T08:34:37Z"
-    },
-    {
-      "title": "美國麻疹疫情創35年新高 CDC通報2026年奪13命",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQczRZMUpRTDN4YUxzSXZfTHRsTFBNeFh3MERqMXBsOXV6SkhlVVJieGN5Ty1sdHhfdkFqZnc3TWJZaFZzOWJCOHhYWllwemozNkIwVmloZTVWYWJhSnJPUEFlNlRqSmpTMnJmc19HbVFKaFR0WGNjeE1GS2pRS2tIcGR0cU1rSmgwcllyUlAyRjJOWkFkbTVrakFyWDYtSWxlbVVrTHF6T3V0N1k0aElTeG1zREFLb1o2NmtyOU9Bb1pLTVRhamNQbWRYQlhLLW5jaVEyTDhEa1pNd2dDZnk2RnZWSF9VQ2Z1TzhRWVk5Uk9leTFwYWJGQnh6eFhkWkVJWHQtUXpDYnR0RjMwSnN4eVUxaVhPQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Health / Medical",
-      "published_at": "2026-12-11T22:58:02Z"
-    },
-    {
-      "title": "聽音樂能改變肝臟代謝藥物能力 加拿大研究首度證實",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNcHZLdGxtTUhpNzc0ZG90UzB1ZHVvdTBXVFJFaU5Kb0NlN0hCTWlPZUo3T0s5b1BYZXhicFFBY2dlWHM1eWxyQXJJRHVjZHlLTHlEX3RZcjEzSG5ONzcwZjFxRWlEdDJtYS1sS1AtNU80eDlMYjVlS3BjYllfb1VyVzNybGdQTmJzY0h6LW05SlVFRnZyTFdOUElIZEFhaWl2aUNYQzVyb2VSVk4wMm1wbVRCdS16NVBaWU5GZm5yTWZ3REhJamVGU2ZQZmd1eUNKdVRubWlhbnNVOEM5MXcweGhTX0dtMkFIc1hwd2ZRbnJzMThRSmt3ODZnUHhBRF9lNFlXVUZlVmEzME1XZWpWYXpZeU1ZZ2Nfczg3aFVNUGFHUVRQWkxRZklZVFJIMk81M3lqcERXQUNRd1FUSzJ4ME9LWlpfNVhhdHFKQVg5S3BpeVZoaW4zUzhyVzY?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "source": "Google News Health / Medical",
-      "published_at": "2026-12-18T05:39:06Z"
+      "published_at": "2026-12-17T22:56:37Z"
     },
     {
       "title": "巴西M痘確診破3000例釀5死專家籲旅客提高警覺| 國際",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQV9zREc5S0NWWFEwUk1JVzhzeFBhcUxTbUZieERZOHE2TXJHTEdmX3FsYi1EQThaeFd2Rld2YVZkQ212d2JNN0ZSZTNqWVY5eDgtZnFEOTB5U2JJV284?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Health / Medical",
       "published_at": "2026-12-18T01:57:00Z"
+    },
+    {
+      "title": "聽音樂能改變肝臟代謝藥物能力 加拿大研究首度證實",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNcHZLdGxtTUhpNzc0ZG90UzB1ZHVvdTBXVFJFaU5Kb0NlN0hCTWlPZUo3T0s5b1BYZXhicFFBY2dlWHM1eWxyQXJJRHVjZHlLTHlEX3RZcjEzSG5ONzcwZjFxRWlEdDJtYS1sS1AtNU80eDlMYjVlS3BjYllfb1VyVzNybGdQTmJzY0h6LW05SlVFRnZyTFdOUElIZEFhaWl2aUNYQzVyb2VSVk4wMm1wbVRCdS16NVBaWU5GZm5yTWZ3REhJamVGU2ZQZmd1eUNKdVRubWlhbnNVOEM5MXcweGhTX0dtMkFIc1hwd2ZRbnJzMThRSmt3ODZnUHhBRF9lNFlXVUZlVmEzME1XZWpWYXpZeU1ZZ2Nfczg3aFVNUGFHUVRQWkxRZklZVFJIMk81M3lqcERXQUNRd1FUSzJ4ME9LWlpfNVhhdHFKQVg5S3BpeVZoaW4zUzhyVzY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Health / Medical",
+      "published_at": "2026-12-18T05:39:06Z"
     },
     {
       "title": "骨質疏鬆非長者專利 日本醫師會示警存骨本須趁年輕 - 商傳媒",
@@ -410,6 +404,12 @@
       "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "Google News Health / Medical",
       "published_at": "2026-12-18T04:24:52Z"
+    },
+    {
+      "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcHA0eXZiVEo1Y2JvSEdSUXdMSFVnbzB2V01vZ1pGTzgzSFdYN1lXMTdENVNzYjNIdGdSQzhmTjZ1NE01U3JwclZReXlqS0FJWURyQXlqblV5RTk4V3F1WW5TUFZ5dHhSU0tGd2VJWnpYS0lMbGJ0VDlIdVgyU0RQREk1V09vdDBPWWRfaFVpV1ZYazNNODlab0p3VzJIaW1BS3dCLVF2cDl5YmtDY0NhN1BpRS1UblVDSVQ3dzB1dEF6T0I4Q3JMRi10RlhxeGtabmNmaHozUjgyRjhWbVB3NG1MaXNRSmhFa2g3c1NNNHBJNWZXN0d4T2g2WlNhaGtnbGZCRGdfNjJVdWM1Zk5kMTk0eWlxbkJBSWNhVk1WTGJYYnR1dUh1c1J5SWQzREZsNy0zcnJRS1hyazVtNGZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Google News Health / Medical",
+      "published_at": "2026-12-18T05:00:43Z"
     }
   ],
   "udn_global": [
@@ -417,46 +417,70 @@
       "title": "15票罷黜副總統莎拉．杜特蒂：菲律賓彈劾政治中的忠誠、責任與民主",
       "url": "https://global.udn.com/global_vision/story/8663/9947830?from=udn_ch1020_main_index",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "封鎖線裡的喵喵聲：南韓首爾都更廢墟內等待救援的浪貓們",
       "url": "https://global.udn.com/global_vision/story/8664/9946554?from=udn_ch1020_main_index",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "韓國AI「一鍵出版」與虛構譯者事件：知識勞動與出版倫理面臨危機？",
       "url": "https://global.udn.com/global_vision/story/8664/9945373?from=udn_ch1020_main_index",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "《恐懼的哲學》：從核戰、恐怖主義到氣候災難，現代人正活在更危險的世界？",
       "url": "https://global.udn.com/global_vision/story/8664/9943966?from=udn_ch1020_main_index",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "當森林消失時，所有人都會消失：巴西亞馬遜雨林捍衛者拉歐尼梅圖克蒂雷的一生",
       "url": "https://global.udn.com/global_vision/story/8662/9943548?from=udn_ch1020_main_index",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "《轉角國際》入圍第40屆吳舜文新聞獎：國際新聞報導獎－文字類",
       "url": "https://global.udn.com/global_vision/story/8662/9877145?from=udn_indexrecommend_ch1020",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     },
     {
       "title": "美沙冬爭議：不應用誤導資訊犧牲最需要幫助的人",
       "url": "https://global.udn.com/global_vision/story/8663/9795300?from=udn_indexrecommend_ch1020",
       "source": "udn 轉角國際",
-      "published_at": "2026-12-18T14:05:31Z"
+      "published_at": "2026-12-18T20:05:28Z"
     }
   ],
   "koc": [
+    {
+      "title": "Google 發表新模型 Gemini Helium：取代只活一個月的 Hydrogen，編碼成本自稱降逾兩成，速度最高提升兩倍",
+      "url": "https://www.kocpc.com.tw/archives/707872",
+      "source": "電腦王阿達",
+      "published_at": "2026-12-18T17:59:18Z"
+    },
+    {
+      "title": "為何台灣大哥大5G SA網速跑不快？NR 2CA、3CA是什麼?",
+      "url": "https://www.kocpc.com.tw/archives/707861",
+      "source": "電腦王阿達",
+      "published_at": "2026-12-18T15:29:47Z"
+    },
+    {
+      "title": "2027行動電源登機規定懶人包",
+      "url": "https://www.kocpc.com.tw/archives/707858",
+      "source": "電腦王阿達",
+      "published_at": "2026-12-18T14:59:51Z"
+    },
+    {
+      "title": "2027年3C產品登機規定懶人包",
+      "url": "https://www.kocpc.com.tw/archives/707855",
+      "source": "電腦王阿達",
+      "published_at": "2026-12-18T14:55:15Z"
+    },
     {
       "title": "TravPrice 日本購物比價神器！直接告訴你商品的台日價差，還整理日本必買排行榜",
       "url": "https://www.kocpc.com.tw/archives/707836",
@@ -474,30 +498,6 @@
       "url": "https://www.kocpc.com.tw/archives/707812",
       "source": "電腦王阿達",
       "published_at": "2026-12-18T05:34:04Z"
-    },
-    {
-      "title": "iCloud+ 隨 iOS 27.3 解鎖 Siri AI 更高額度與「捷徑」Pro 級模型",
-      "url": "https://www.kocpc.com.tw/archives/707802",
-      "source": "電腦王阿達",
-      "published_at": "2026-12-18T05:19:26Z"
-    },
-    {
-      "title": "PlayStation 揭密 PS5 歷經 6 年依然穩如泰山的「煉獄級」品管測試",
-      "url": "https://www.kocpc.com.tw/archives/707787",
-      "source": "電腦王阿達",
-      "published_at": "2026-12-18T01:50:38Z"
-    },
-    {
-      "title": "Typeless、Wispr Flow 要哭了！Claude 免費推出 AI 語音輸入功能，幾乎所有 App 都能用，還能自動修正口誤",
-      "url": "https://www.kocpc.com.tw/archives/707788",
-      "source": "電腦王阿達",
-      "published_at": "2026-12-18T01:48:02Z"
-    },
-    {
-      "title": "防堵 AI 爬蟲新招？Google 搜尋結果第 4 頁起強制要求登入驗證身分",
-      "url": "https://www.kocpc.com.tw/archives/707781",
-      "source": "電腦王阿達",
-      "published_at": "2026-12-18T01:00:40Z"
     }
   ],
   "usccg": [
@@ -505,255 +505,255 @@
       "title": "HotelFT 限时福利活动：预订即可享4%返利",
       "url": "https://www.uscreditcardguide.com/hotelft-rewards-2026/",
       "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "Bilt 信用卡 2027 年福利改动",
+      "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+      "source": "US Credit Card Guide",
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "Chase Sapphire Reserve for Business 商业信用卡【2026.12 更新：200k 开卡奖励 即将过期】",
+      "url": "https://www.uscreditcardguide.com/chase-sapphire-reserve-for-business/",
+      "source": "US Credit Card Guide",
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "美航AA 2027会员调整：新增Silverbird等级，保级门槛小幅上涨，白板积分累积变弱",
       "url": "https://www.uscreditcardguide.com/meihangaa-2027huiyuandiaozhengxinzengsilverbirddengjibaojimenkanxiaofushangzhangbaibanjifenleijiai/",
       "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "哪些外国人可以免签入境中国【2026.12 更新：海南免签新增摩尔多瓦、老挝等20国！】",
       "url": "https://www.uscreditcardguide.com/visa-free-to-china/",
       "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "DoorDash 外卖可以攒AA里程和LP了，新用户可得2,000 AA里程",
       "url": "https://www.uscreditcardguide.com/doordash-waimaikeyizanaalichenghelplexinyonghukede2000-aalicheng/",
       "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "PNC Cash Rewards 信用卡【2026.12 更新：$250 开卡奖励】",
       "url": "https://www.uscreditcardguide.com/pnc-cash-rewards/",
       "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
-    },
-    {
-      "title": "5%季度返现卡激活提醒【2026.12 更新：来激活2027 Q1啦！】",
-      "url": "https://www.uscreditcardguide.com/rotating-category-reminder/",
-      "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
-    },
-    {
-      "title": "Hilton for Luxury 介绍：双人早餐，$100消费额度，双倍积分等福利【2026.12：更新当前促销列表】",
-      "url": "https://www.uscreditcardguide.com/complete-guide-to-hilton-for-luxury-program-formerly-impresario/",
-      "source": "US Credit Card Guide",
-      "published_at": "2026-12-18T14:05:33Z"
+      "published_at": "2026-12-18T20:05:31Z"
     }
   ],
   "frequent_miler": [
     {
-      "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
-      "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "title": "IHG award sale: Save 20% on Iberostar stays booked with points (targeted)",
+      "url": "https://frequentmiler.com/ihg-award-sale-save-20-on-iberostar-stays-booked-with-points-targeted/",
       "source": "Frequent Miler",
-      "published_at": "2026-12-18T13:45:42Z"
+      "published_at": "2026-12-18T19:45:00Z"
     },
     {
-      "title": "JetBlue offers a holiday gift. Do I go for Mosaic 3?",
-      "url": "https://frequentmiler.com/jetblue-offers-a-holiday-gift-do-i-go-for-mosaic-3/",
+      "title": "30% or 25X at Get Your Guide via Capital One Shopping / Offers",
+      "url": "https://frequentmiler.com/25x-at-get-your-guide-via-capital-one-shopping-offers/",
       "source": "Frequent Miler",
-      "published_at": "2026-12-18T12:36:07Z"
+      "published_at": "2026-12-18T18:45:19Z"
     },
     {
-      "title": "Buy Delta gift cards, get up to $100 in Amazon gift cards",
-      "url": "https://frequentmiler.com/buy-delta-gift-cards-and-get-up-to-100-in-amazon-gift-cards-free/",
+      "title": "World of Hyatt: Earn up to 2K points per stay with targeted offers",
+      "url": "https://frequentmiler.com/world-of-hyatt-earn-up-to-2k-points-per-stay-with-targeted-offers/",
       "source": "Frequent Miler",
-      "published_at": "2026-12-17T23:45:09Z"
+      "published_at": "2026-12-18T17:45:54Z"
     },
     {
-      "title": "American AAdvantage to raise elite status qualification thresholds and add new “Silverbird” tier",
-      "url": "https://frequentmiler.com/american-aadvantage-to-raise-elite-status-qualification-thresholds-and-add-new-silverbird-tier/",
+      "title": "How to save money on dining with inKind (increased referral offer)",
+      "url": "https://frequentmiler.com/inkind/",
       "source": "Frequent Miler",
-      "published_at": "2026-12-17T22:51:41Z"
+      "published_at": "2026-12-18T16:45:16Z"
     },
     {
-      "title": "Singapore Airlines: Premium Economy between US and Asia starting at 56K",
-      "url": "https://frequentmiler.com/singapore-airlines-premium-economybetween-asia-and-us-starting-at-55k/",
+      "title": "Wells Fargo Transfer Partners: Which ones are Best?",
+      "url": "https://frequentmiler.com/wells-fargo-transfer-partners-which-are-best/",
       "source": "Frequent Miler",
-      "published_at": "2026-12-17T21:46:35Z"
+      "published_at": "2026-12-18T14:45:09Z"
     }
   ],
   "frequent_miler_quick_deals": [
     {
+      "title": "IHG award sale: Save 20% on Iberostar stays booked with points (targeted)",
+      "url": "https://frequentmiler.com/ihg-award-sale-save-20-on-iberostar-stays-booked-with-points-targeted/",
+      "source": "Frequent Miler Quick Deals",
+      "published_at": "2026-12-18T19:45:00Z"
+    },
+    {
+      "title": "30% or 25X at Get Your Guide via Capital One Shopping / Offers",
+      "url": "https://frequentmiler.com/25x-at-get-your-guide-via-capital-one-shopping-offers/",
+      "source": "Frequent Miler Quick Deals",
+      "published_at": "2026-12-18T18:45:19Z"
+    },
+    {
+      "title": "World of Hyatt: Earn up to 2K points per stay with targeted offers",
+      "url": "https://frequentmiler.com/world-of-hyatt-earn-up-to-2k-points-per-stay-with-targeted-offers/",
+      "source": "Frequent Miler Quick Deals",
+      "published_at": "2026-12-18T17:45:54Z"
+    },
+    {
+      "title": "How to save money on dining with inKind (increased referral offer)",
+      "url": "https://frequentmiler.com/inkind/",
+      "source": "Frequent Miler Quick Deals",
+      "published_at": "2026-12-18T16:45:16Z"
+    },
+    {
       "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
       "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
       "source": "Frequent Miler Quick Deals",
       "published_at": "2026-12-18T13:45:42Z"
-    },
-    {
-      "title": "Buy Delta gift cards, get up to $100 in Amazon gift cards",
-      "url": "https://frequentmiler.com/buy-delta-gift-cards-and-get-up-to-100-in-amazon-gift-cards-free/",
-      "source": "Frequent Miler Quick Deals",
-      "published_at": "2026-12-17T23:45:09Z"
-    },
-    {
-      "title": "Singapore Airlines: Premium Economy between US and Asia starting at 56K",
-      "url": "https://frequentmiler.com/singapore-airlines-premium-economybetween-asia-and-us-starting-at-55k/",
-      "source": "Frequent Miler Quick Deals",
-      "published_at": "2026-12-17T21:46:35Z"
-    },
-    {
-      "title": "PayRewards adds JetBlue as a transfer partner with a 40% bonus",
-      "url": "https://frequentmiler.com/payrewards-adds-jetblue-as-a-transfer-partner-with-a-40-transfer-bonus/",
-      "source": "Frequent Miler Quick Deals",
-      "published_at": "2026-12-17T20:45:50Z"
-    },
-    {
-      "title": "50%",
-      "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
-      "source": "Frequent Miler Quick Deals",
-      "published_at": "2026-12-17T18:45:30Z"
     }
   ],
   "uscardforum_top": [
     {
-      "title": "水一贴，12岁的娃今天第一次独自坐国际航班",
-      "url": "https://www.uscardforum.com/t/topic/554220",
+      "title": "回国 startup 讨论帖",
+      "url": "https://www.uscardforum.com/t/topic/554455",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
-    },
-    {
-      "title": "uber one免费赠送bestbuy plus",
-      "url": "https://www.uscardforum.com/t/topic/554240",
-      "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "[潭赚我亏] 2026年度大毛总结",
       "url": "https://www.uscardforum.com/t/topic/554430",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
-    },
-    {
-      "title": "回国 startup 讨论帖",
-      "url": "https://www.uscardforum.com/t/topic/554455",
-      "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "costco虾饺便宜且健康",
       "url": "https://www.uscardforum.com/t/topic/554330",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
-    },
-    {
-      "title": "加航温哥华",
-      "url": "https://www.uscardforum.com/t/topic/554320",
-      "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "车做年检，被推荐做alignment（四轮定位），怀疑收钱没办事（有行车记录仪记录)，请问如何撕。谢谢",
       "url": "https://www.uscardforum.com/t/topic/554296",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
-      "title": "告别一个从 b 站上消失的人",
-      "url": "https://www.uscardforum.com/t/topic/554246",
+      "title": "苏州SLH | 富观同里御史府 DP",
+      "url": "https://www.uscardforum.com/t/topic/554417",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
-      "title": "EyeMed 眼镜额度 12",
-      "url": "https://www.uscardforum.com/t/topic/554235",
+      "title": "加航温哥华",
+      "url": "https://www.uscardforum.com/t/topic/554320",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
-      "title": "as境内伙伴兑换即将大贬值",
-      "url": "https://www.uscardforum.com/t/topic/554288",
+      "title": "纽约Black Teens地铁持手术刀袭击割裂乘客面部，被捕后已被法官批准监管释放",
+      "url": "https://www.uscardforum.com/t/topic/554452",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "原来机票不是越早订越便宜",
+      "url": "https://www.uscardforum.com/t/topic/554475",
+      "source": "美卡論壇 Top",
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "字节bellevue有女的蹲到马桶上拉屎拉到外面了",
       "url": "https://www.uscardforum.com/t/topic/554281",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "4年没用掉的维珍积分终于找机会用了，美国短途真的是垄断价格",
+      "url": "https://www.uscardforum.com/t/topic/554382",
+      "source": "美卡論壇 Top",
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "as境内伙伴兑换即将大贬值",
+      "url": "https://www.uscardforum.com/t/topic/554288",
+      "source": "美卡論壇 Top",
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "如何看待长辈没苦硬吃",
       "url": "https://www.uscardforum.com/t/topic/554346",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "Claude 出新输入法了，还是免费的",
       "url": "https://www.uscardforum.com/t/topic/554338",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
+      "title": "兄弟们听我一句劝：山下路滑，别见着个“美女”就急着去当接盘侠！",
+      "url": "https://www.uscardforum.com/t/topic/554437",
+      "source": "美卡論壇 Top",
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "DoorDash $25gc卖$17，需要1万人砍",
       "url": "https://www.uscardforum.com/t/topic/554314",
       "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
-    },
-    {
-      "title": "阿伟罗航空达拉斯第三机场DTX",
-      "url": "https://www.uscardforum.com/t/topic/554335",
-      "source": "美卡論壇 Top",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     }
   ],
   "doctor_of_credit": [
     {
+      "title": "Rove Miles is offering up to a 65% transfer bonus to Turkish Airlines & Japan Airlines. The bonus receive depends on your status with Rove",
+      "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22Rove%20Miles%20is%20offering%20up%20to%20a%2065%25%20transfer%20bonus%20to%20Turkish%20Airlines%20%26%20Japan%20Airlines.%20The%20bonus%20receive%20depends%20on%20your%20status%20with%20Rove%22",
+      "source": "Doctor of Credit",
+      "published_at": "2026-12-18T20:05:31Z"
+    },
+    {
       "title": "Check your email: Delta SkyMiles Shopping is offering 500 bonus Delta miles when you shop $50 or more through their shopping portal. Valid 12/17",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22Check%20your%20email%3A%20Delta%20SkyMiles%20Shopping%20is%20offering%20500%20bonus%20Delta%20miles%20when%20you%20shop%20%2450%20or%20more%20through%20their%20shopping%20portal.%20Valid%2012/17%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "TradeUp brokerage is offering new and existing customers a $150-$8,000 bonus for cash deposits or equity transfers of $10,000",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22TradeUp%20brokerage%20is%20offering%20new%20and%20existing%20customers%20a%20%24150-%248%2C000%20bonus%20for%20cash%20deposits%20or%20equity%20transfers%20of%20%2410%2C000%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "List of all the best checking, savings and bank account bonuses for December, 2026. $3,500+ in nationwide bonuses. $10,000+ in state bonuses.",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22List%20of%20all%20the%20best%20checking%2C%20savings%20and%20bank%20account%20bonuses%20for%20December%2C%202026.%20%243%2C500%2B%20in%20nationwide%20bonuses.%20%2410%2C000%2B%20in%20state%20bonuses.%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "Get 10% discount on dozens of gift card brands, including Chipotle, Southwest",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22Get%2010%25%20discount%20on%20dozens%20of%20gift%20card%20brands%2C%20including%20Chipotle%2C%20Southwest%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "US Mobile is offering a sale",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22US%20Mobile%20is%20offering%20a%20sale%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "CIT Bank is offering a bonus .35% boost for new and existing CIT Bank customers when you apply promo code CITBOOST. Enrollment required",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22CIT%20Bank%20is%20offering%20a%20bonus%20.35%25%20boost%20for%20new%20and%20existing%20CIT%20Bank%20customers%20when%20you%20apply%20promo%20code%20CITBOOST.%20Enrollment%20required%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "According to documents sighted by WSJ Uber is in talks with banks to launch a new Uber credit card. Previously Uber partnered with Barclays for the Barclaycard Uber Credit Card, this card was launched in 2017 and discontinued in 2021...",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22According%20to%20documents%20sighted%20by%20WSJ%20Uber%20is%20in%20talks%20with%20banks%20to%20launch%20a%20new%20Uber%20credit%20card.%20Previously%20Uber%20partnered%20with%20Barclays%20for%20the%20Barclaycard%20Uber%20Credit%20Card%2C%20this%20card%20was%20launched%20in%202017%20and%20discontinued%20in%202021...%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     },
     {
       "title": "Costco is selling a $100 inKind giftcard for $69.99",
       "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22Costco%20is%20selling%20a%20%24100%20inKind%20giftcard%20for%20%2469.99%22",
       "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
-    },
-    {
-      "title": "Google Play: Save on gift cards for Starbucks, Instacart, Home Depot, Lowe's, Uber, Lyft, Chipotle, Hotels.com, Disney, Chevron, DoorDash, Ulta and more",
-      "url": "https://www.google.com/search?q=site%3Adoctorofcredit.com%20%22Google%20Play%3A%20Save%20on%20gift%20cards%20for%20Starbucks%2C%20Instacart%2C%20Home%20Depot%2C%20Lowe%27s%2C%20Uber%2C%20Lyft%2C%20Chipotle%2C%20Hotels.com%2C%20Disney%2C%20Chevron%2C%20DoorDash%2C%20Ulta%20and%20more%22",
-      "source": "Doctor of Credit",
-      "published_at": "2026-12-18T14:05:34Z"
+      "published_at": "2026-12-18T20:05:31Z"
     }
   ]
 }
