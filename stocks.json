@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:00:38Z",
+  "updated_at": "2026-12-24T11:00:38Z",
   "assets": [
     {
       "name": "VOO",
@@ -65,7 +65,7 @@
       "name": "BTC-USD",
       "display_name": "BTCUSD",
       "currency": "USD",
-      "current": 47755.28,
+      "current": 48096.23,
       "prev": 46998.79,
       "prev2": 47983.52,
       "prev3": 44984.32,
@@ -86,9 +86,9 @@
       "display_name": "TPE:0050",
       "currency": "TWD",
       "current": 89.25,
-      "prev": 90.45,
-      "prev2": 90.0,
-      "prev3": 89.95,
+      "prev": 87.05,
+      "prev2": 90.45,
+      "prev3": 90.0,
       "stale": false
     },
     {
